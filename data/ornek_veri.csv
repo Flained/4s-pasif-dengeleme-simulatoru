@@ -1,0 +1,6 @@
+parametre,deger,birim
+v_balance_start,3.90,V
+delta_v_threshold,20,mV
+bleed_resistor,10,ohm
+cell_count,4,adet
+nominal_cell_voltage,3.7,V
