@@ -4,7 +4,8 @@
 
 Bu proje, 4 hücreli seri (4S, 14.8 V nominal) bir Li-ion bataryada pasif hücre dengelemeyi simüle eden bir Streamlit uygulamasıdır. Seri bağlı hücreler zamanla birbirinden farklı voltaja ulaşabilir. Bu fark, aşırı şarj ve kapasite kaybına yol açar. Uygulama, voltajı yüksek hücrelerin deşarj dirençlerinin nasıl devreye girdiğini, voltajların nasıl dengelendiğini ve bu sırada ısı olarak ne kadar güç ve enerji harcandığını gösterir.
 
-**Hazırlayanlar:** Mustafa Alperen ÇAKIR ve Burak ATEŞLİOĞLU
+**Hazırlayanlar:** Mustafa Alperen ÇAKIR ve Burak ATEŞLİOĞLU 
+
 **Okul:** Bursa Uludağ Üniversitesi Gemlik Meslek Yüksekokulu, Hibrid ve Elektrikli Taşıtlar Teknolojisi
 
 ## 2. Kullanılan Açık Veri Kaynağı
