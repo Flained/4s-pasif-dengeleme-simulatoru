@@ -26,7 +26,7 @@ pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-**Canlı demo:** [Streamlit linkini buraya yapıştıracağız]
+**Canlı demo:** https://4s-pasif-dengeleme-simulatoru.streamlit.app/
 
 ## 4. Kullanılan Formüller
 
