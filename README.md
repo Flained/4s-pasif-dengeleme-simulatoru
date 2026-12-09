@@ -36,6 +36,4 @@ python -m streamlit run app.py
 - Harcanan güç: P = V² / R
 - Harcanan enerji: E = P × t
 
-## 5. Ekran Görüntüleri
 
-[Normal çalışma ve alarm anı ekran görüntülerini buraya ekleyeceğiz]
