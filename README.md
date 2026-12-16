@@ -1,4 +1,11 @@
-# 4 Hücreli (4S) Mini Batarya Pasif Dengeleme Simülatörü
+Okul Adı : Bursa Uludağ Üniversitesi Gemlik Asımkocabıyık Meslek Yüksekokulu
+Proje Kodu Adı : Proje 3.3: 4 Hücreli (4S) Mini Batarya Pasif Dengeleme Simülatörü
+1. Öğrenci adı soyadı : Mustafa Alperen Çakır
+2. Öğrenci adı soyadı : Burak Ateşlioğlu
+Ders Kodu - adı : EHAZ101 - HİBRİD VE ELEKTRİK MOTORLU TAŞITLAR TEKNOLOJİSİ
+Dersin Hocası : Dr. Ögr. Üyesi AHMET KARAKÜÇÜK
+
+
 
 ## 1. Projenin Adı ve Amacı
 
@@ -35,5 +42,7 @@ python -m streamlit run app.py
 - Dengeleme akımı: I = V / R
 - Harcanan güç: P = V² / R
 - Harcanan enerji: E = P × t
+
+- 
 
 
