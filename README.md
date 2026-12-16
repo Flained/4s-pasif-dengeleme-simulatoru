@@ -3,9 +3,9 @@ Okul Adı : Bursa Uludağ Üniversitesi Gemlik Asımkocabıyık Meslek Yüksekok
 Proje Kodu Adı : Proje 3.3: 4 Hücreli (4S) Mini Batarya Pasif Dengeleme Simülatörü
 
 1. Öğrenci adı soyadı : Mustafa Alperen Çakır
-2. 
-3. Öğrenci adı soyadı : Burak Ateşlioğlu
-4. 
+   
+2.  Öğrenci adı soyadı : Burak Ateşlioğlu
+
 Ders Kodu - adı : EHAZ101 - HİBRİD VE ELEKTRİK MOTORLU TAŞITLAR TEKNOLOJİSİ
 
 Dersin Hocası : Dr. Ögr. Üyesi AHMET KARAKÜÇÜK
